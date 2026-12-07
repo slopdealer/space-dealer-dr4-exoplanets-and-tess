@@ -1,0 +1,70 @@
+{
+  "study_id": "AS-034",
+  "title": "All-Sky Audit of Gaia DR4 Exoplanet Candidates, Live NASA TESS Transit Stress-Testing, and Twelve Verified Uncatalogued Giant Planets Led by Gaia-ASOI-00314 (AS-034)",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "generated_date": "2026-12-07",
+  "line_endings": "LF",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2245,
+      "sha256": "3288c81efd4aaf39612c40ef665bf369f567168c1dbb732d080c6fbce99553ea"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 665,
+      "sha256": "ce861ac45b56b069d52be9468eb2b5247c6ea7bf55b53884703b8582c46e6b58"
+    },
+    {
+      "path": "figures/fig1_dr4_exoplanet_catalog_audit_and_mass_period.png",
+      "bytes": 1402914,
+      "sha256": "148c395ddaa55c8abf9e4f1279eaa537e35a887fb3695317566ac75b2137c3a6"
+    },
+    {
+      "path": "figures/fig2_live_tess_superflare_and_troi_stress_test.png",
+      "bytes": 1871286,
+      "sha256": "645bb336e510f4fade4efc1e65758b5d131d27db106c0bee997672f299954fcd"
+    },
+    {
+      "path": "figures/gold12_exoplanet_cutout_sheet.png",
+      "bytes": 2283898,
+      "sha256": "4d3105fea8138aea395ae3f1b25be44f3422fd0009d6ed833f8f0376093907f7"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4995,
+      "sha256": "ef02270b501ef9f125d4afaae6de6e06a55f94a5bfc16edf105151bf9f7b7fc5"
+    },
+    {
+      "path": "tables/as034_catalog_audit_9595.csv",
+      "bytes": 3542,
+      "sha256": "4b2c39efcb06d9b610c5350bd65f0f30d85fd91c0822a3e654e14dd6ec998516"
+    },
+    {
+      "path": "tables/as034_clean_cold_jupiters_142.csv",
+      "bytes": 85175,
+      "sha256": "f61df365b7cd69c08da961956f2ff97d322634c1bbb8d10415010219f9c9b8ba"
+    },
+    {
+      "path": "tables/as034_tess_troi_stress_test.csv",
+      "bytes": 4329,
+      "sha256": "88db8ca93a9d62ce08b3d1ab1b648a9d395da5807dcfd2b2c32c83550bb3571e"
+    },
+    {
+      "path": "tables/gold12_dr4_uncatalogued_exoplanets.csv",
+      "bytes": 10499,
+      "sha256": "67408fd4448bcc8d5f53b326069ec7026f8947f2a25d7ec78f7425b5e4703fcf"
+    },
+    {
+      "path": "verify_as034.py",
+      "bytes": 13069,
+      "sha256": "9a8bf1c7300c4d553f04ce39d340cdf53fe34d422210b53e992fab0027e217c8"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "All-Sky Audit of Gaia DR4 Exoplanet Candidates, Live NASA TESS Transit Stress-Testing, and Twelve Verified Uncatalogued Giant Planets Led by Gaia-ASOI-00314 (AS-034)"
+message: "If you use these catalogs, live NASA TESS vetting verdicts, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-034/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-exoplanets-and-tess"

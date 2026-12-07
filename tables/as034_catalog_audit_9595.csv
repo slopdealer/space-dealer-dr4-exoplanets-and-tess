@@ -1,0 +1,18 @@
+cohort_id,description,n_rows,denom_rows,share_pct,median_g_mag,median_period_d,median_mass_mjup,median_sig,audit_notes
+Catalog_Total,All gaiadr4.gaia_exoplanet_candidates rows,9595,9595,100.0,12.41,1479.7,11.24,6.72,"9,581 unique source_ids (14 dual-row sources); 0 overlap with prior Space Dealer studies"
+Novelty_Known,Known in Gaia known_system / confirmed_id / NASA PS / TOI,956,9595,9.96,12.49,1020.4,9.99,8.23,"914 Gaia known_system, 14 gaia_confirmed_id, 616 NASA pscomppars (<15 arcsec), 732 NASA TOI (<15 arcsec)"
+Novelty_Flagged,Flagged in Gaia comments (REJECTED/SB2/REVIEW/SPURIOUS),130,9595,1.35,12.77,10.5,627.83,17.06,"128 exact keywords (87 REJECTED, 26 SB2, 12 REVIEW, 3 SPURIOUS) + 2 compound (SB2?, REVIEW;RVOI)"
+Novelty_Uncatalogued,Uncatalogued and unflagged candidates,8531,9595,88.91,12.38,1492.7,11.25,6.67,Primary discovery pool before mass-bound and quality cuts
+Mass_Trap_UpperGt80,Primary nss_masses m2_upper > 80 M_Jup (stellar permitted),5821,7378,78.9,12.96,1479.9,810.84,6.85,"5,821/7,378 (78.90%) allow stellar-mass companions; 5819 have m2=NULL (5776 with m2_upper>80)"
+Mass_Explicit_Planet,Explicit m2 (nss_masses or supp) < 13 M_Jup,976,1764,55.33,11.6,1359.6,7.03,6.76,"Planetary-mass point estimates across 1,764 rows with finite m2"
+Mass_Explicit_BD,"Explicit m2 in [13, 80] M_Jup (brown dwarf regime)",743,1764,42.12,11.6,1657.5,22.88,6.37,Substellar brown dwarf companions listed in exoplanet candidates table
+Mass_Explicit_Stellar,Explicit m2 > 80 M_Jup (hydrogen-burning stars),45,1764,2.55,10.64,19.0,691.66,22.59,45 rows whose point-estimate mass already exceeds the 80 M_Jup stellar boundary
+Origin_PDark_Pure,Pure origin='PDark' pathology tail,161,9595,1.68,12.23,1053.8,154.83,2.21,"100% OrbitalAlternative, median sig=2.21, 90/161 (55.90%) e>0.7; 1 finite m2=154.83 M_Jup, 28 m2_upper med=584.9 M_Jup (100% stellar), 133 unmodeled"
+Period_1000_2000d,"Astrometric orbits piling up at P = 1,000-2,000 d",4676,7420,63.02,12.44,1574.4,9.42,7.21,"4,676/7,420 (63.02%) cluster near DR4 5.5-yr baseline; 729 (9.82%) >2,000 d; 2015 (27.16%) <1,000 d"
+Period_ScanAliases,Astrometric orbits near scan/parallax aliases (63/182.6/365 d),35,7420,0.47,,,,,"Cleanly suppressed in DR4: 63 d=5 (0.07%), 182.6 d=8 (0.11%), 365 d=22 (0.30%)"
+Quality_IPD_gt_0p1,Unresolved-binary flag ipd_gof_harmonic_amplitude > 0.1,1316,9595,13.72,12.28,1022.1,15.27,5.84,Strong driver of Gaia-TROI scan-angle false alarms when paired with sub-2 arcsec neighbors
+Quality_NSS_GOF_gt5,Poor orbital fit nss_gof > 5,575,9595,5.99,11.82,1635.6,19.77,7.64,Excess astrometric residual goodness-of-fit
+Quality_RUWE_gt1p4,Single-star astrometric noise ruwe > 1.4,302,9595,3.15,13.04,1596.2,23.12,8.31,Plus 58 rows with ipd_frac_multi_peak > 5 and 26 rows with fraction_double_lined > 0.1
+Schema_Parallax_NULL,gaia_source.parallax IS NULL (parallax lives in NSS),1783,9595,18.58,11.82,1847.1,14.02,3.54,"1,783 rows lack gaia_source.parallax (1,245 carry nss_parallax); 7,237 lack single-star ruwe/ipd when replaced by NSS"
+Transit_Subset_All,Gaia DR4 planetary transit candidates (vari_planetary_transit),1010,9595,10.53,12.95,2.25,,,"1,309 rows with transit solution_type (1,010 joined to vari_planetary_transit); live TESS proves 5/6 (83.3%) initial / 6/10 (60%) expanded flat false alarms"
+Clean_ColdJupiters_142,Clean bright uncatalogued ExoProba cold Jupiters,142,9595,1.48,11.39,1343.2,7.83,13.16,"G<=12.5, sig>=10, m2<13 M_Jup, m2_upper<20 M_Jup, RUWE/IPD/GOF/SB2 clean, uncatalogued; source pool for Gold 11 astrometric planets"
