@@ -1,4 +1,6 @@
-# Space Dealer Study AS-034: All-Sky Audit of Gaia DR4 Exoplanet Candidates, Live NASA TESS Transit Stress-Testing, and Twelve Verified Uncatalogued Giant Planets
+# All-Sky Audit of the Gaia DR4 Exoplanet Candidate Table with TESS Transit Checks, and a Vetted Shortlist of Twelve Gaia Giant-Planet Candidates (AS-034)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
 **Release Date:** 2026-12-07
@@ -11,13 +13,13 @@
 
 ## Overview
 
-This open-data archive accompanies Space Dealer Astronomy Study **AS-034**. We conduct a complete all-sky statistical reality check of all `9,595` rows (`9,581` unique stars) in `gaiadr4.gaia_exoplanet_candidates`, stress-test bright uncatalogued dwarf `Gaia-TROI` transit candidates and double-orbit candidate `Gaia-ASOI-07986` directly against live multi-sector NASA TESS light curves (`SPOC`, `TESS-SPOC`, and `QLP`), and curate `142` clean bright uncatalogued cold Jupiters topped by **12 visually and live-TESS-verified uncatalogued giant planets**.
+This open-data archive accompanies Space Dealer Astronomy Study **AS-034**. We conduct a complete all-sky statistical reality check of all `9,595` rows (`9,581` unique stars) in `gaiadr4.gaia_exoplanet_candidates`, stress-test bright uncatalogued dwarf `Gaia-TROI` transit candidates and double-orbit candidate `Gaia-ASOI-07986` directly against live multi-sector NASA TESS light curves (`SPOC`, `TESS-SPOC`, and `QLP`), and curate `142` clean bright uncatalogued cold Jupiters topped by **12 Gaia DR4 giant-planet candidates (11 Gaia-ASOI astrometric candidates awaiting radial velocities and the previously reported transit candidate TIC 34371411.01)**.
 
 ### Key Results
 
 1. **78.9% Stellar-Mass Upper-Bound Trap and Catalog Systematics (`9,595` Rows):** Across `7,378` candidates carrying primary `nss_masses` upper limits, `5,821 / 7,378` (`78.90%`) allow luminous stellar companions (`m2_upper > 80 M_Jup`; `5,819` lack finite `m_2`). Pure `origin = 'PDark'` entries (`161` rows, all `OrbitalAlternative`) show median significance `2.21`, `55.90%` (`90/161`) high eccentricities (`e > 0.7`), and stellar masses (`1` explicit `m_2 = 154.83 M_Jup`, `28` `m2_upper` median `584.9 M_Jup`). Astrometric orbits pile up at `P = 1,000-2,000 d` (`63.02%`, `4,676/7,420`), `1,316` rows have `ipd_gof_harmonic_amplitude > 0.1`, and `1,783` rows have `gaia_source.parallax IS NULL`.
 2. **Live NASA TESS Stress Test of Bright `Gaia-TROI` Transits and `Gaia-ASOI-07986`:** Live multi-sector NASA TESS photometry proves that **`5 / 6` (`83.3%`)** of the initial brightest uncatalogued dwarf `Gaia-TROI` candidates (`6 / 10 = 60.0%` in our expanded ten-star stress test) are dead-flat false alarms (`396-804 ppm` 30-min MAD vs `7,493-13,403 ppm` claimed), driven predominantly by sub-2" visual companions (`optical_pair` / `gaia_source_environment`) and elevated `ipd_gof_harmonic_amplitude`. Among the `4` genuine TESS transits detected across the 10-target sample, **`3 / 4` (`75%`)** suffered severe Gaia DR4 period aliasing, led by the rescued `175.3 sigma` (`8,590 +/- 60 ppm`, `1.31 R_Jup`, `0.098"` S87 centroid) Hot Jupiter **`Gaia-TROI-01012`** (`TIC 34371411`, true 6.08-year period `3.8826530 +/- 0.0000035 d` across `18` transits in Sectors 6, 33, and 87 vs Gaia DR4's aliased `3.417051 d`). Simultaneously, TESS Sector 46 (`P_rot = 6.28 d`, `3.47%` spots, `20.9 sigma` flare) and `eROSITA eRASS1` (`L_X = 2.52e29 erg s^-1`) debunk double-orbit candidate **`Gaia-ASOI-07986`** as a tidally locked RS CVn active binary.
-3. **142 Clean Uncatalogued Cold Jupiters and the Gold 12 Portfolio:** Led by the young (`~400-650 Myr`), `50.1 pc`, `eROSITA` X-ray (`L_X = 5.04e28 erg s^-1`), repeat-superflaring K4V host **`Gaia-ASOI-00314`** (`DR4 5184695339307290112`, `TIC 439874011`: edge-on `i = 87.77 +/- 2.70 deg`, `P = 924.65 d`, `e = 0.058`, `m_2 = 5.49 M_Jup`, `25.4 sigma`, `P_rot = 10.51 d`, twin superflares at `32.1 sigma` in S4 and `22.8 sigma` in S31), paired with ultra-quiet `G = 9.10` multi-body host `Gaia-ASOI-08072`, edge-on X-ray rotator `Gaia-ASOI-00173`, `39.9 sigma` flagship `Gaia-ASOI-00596`, 43-sector TESS CVZ host `Gaia-ASOI-00175`, six more verified isolated cold Jupiters, and rescued Hot Jupiter `Gaia-TROI-01012`.
+3. **142 Clean Cold Jupiters and the Gold 12 Portfolio:** Led by the young (`~400-650 Myr`), `50.1 pc`, `eROSITA` X-ray (`L_X = 5.04e28 erg s^-1`), repeat-superflaring K4V host **`Gaia-ASOI-00314`** (`DR4 5184695339307290112`, `TIC 439874011`: edge-on `i = 87.77 +/- 2.70 deg`, `P = 924.65 d`, `e = 0.058`, `m_2 = 5.49 M_Jup`, `25.4 sigma`, `P_rot = 10.51 d`, twin superflares at `32.1 sigma` in S4 and `22.8 sigma` in S31), paired with ultra-quiet `G = 9.10` multi-body host `Gaia-ASOI-08072`, edge-on X-ray rotator `Gaia-ASOI-00173`, `39.9 sigma` flagship `Gaia-ASOI-00596`, 43-sector TESS CVZ host `Gaia-ASOI-00175`, six more verified isolated cold Jupiters, and rescued Hot Jupiter `Gaia-TROI-01012`.
 
 ## Package Contents
 
@@ -71,3 +73,7 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | `1712527263348767488` | Gaia-ASOI-00603 | BD+75 511 | SIMBAD | high proper-motion star; 37 references | 0.00 |
 | `2202866529734431744` | Gaia-ASOI-00491 | G 232-51 | SIMBAD | high proper-motion star; 17 references | 0.00 |
 | `2748838035046013696` | Gaia-ASOI-07942 | G 30-53 | SIMBAD | high proper-motion star; 11 references | 0.01 |
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the NASA TESS mission, with data from the Mikulski Archive for Space Telescopes (MAST); the eROSITA all-sky survey (eRASS1) on the Spectrum-Roentgen-Gamma mission; the Zwicky Transient Facility; the SIMBAD database and the VizieR catalogue service, operated at CDS, Strasbourg; the AAVSO International Variable Star Index (VSX); the Pan-STARRS1 surveys; the DESI Legacy Imaging Surveys; the All-Sky Automated Survey for Supernovae; the Multiple Star Catalog (Tokovinin). Earlier designations and papers for individual objects are credited in the tables and notes above.
