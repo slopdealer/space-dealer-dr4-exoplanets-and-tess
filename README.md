@@ -7,6 +7,8 @@
 
 > **Literature update (9 December 2026).** Prior designations are credited for 6 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study **AS-034**. We conduct a complete all-sky statistical reality check of all `9,595` rows (`9,581` unique stars) in `gaiadr4.gaia_exoplanet_candidates`, stress-test bright uncatalogued dwarf `Gaia-TROI` transit candidates and double-orbit candidate `Gaia-ASOI-07986` directly against live multi-sector NASA TESS light curves (`SPOC`, `TESS-SPOC`, and `QLP`), and curate `142` clean bright uncatalogued cold Jupiters topped by **12 visually and live-TESS-verified uncatalogued giant planets**.
@@ -37,6 +39,14 @@ Requires only Python 3 standard library (zero third-party packages):
 python verify_as034.py
 ```
 
+## Epoch radial-velocity check of Gaia-TROI-01012 (9 December 2026)
+
+After an outside report showed that catalogue-level radial-velocity statistics are not a test of orbital motion, the Gaia DR4 epoch radial velocities of the transit candidate retained in this study were folded at its TESS period. The same test removed one candidate from each of two companion studies of this programme.
+
+For `Gaia-TROI-01012` (Gaia DR4 `2999907976198598784`, `TIC 34371411`, `P = 3.882653 d`) there are `34` valid epoch velocities with a median uncertainty of `2.1 km/s`. A sinusoid at the transit period with free phase gives a semi-amplitude `K = 0.32 +/- 0.54 km/s`, consistent with zero (chi-square `17.8` for a constant velocity and `17.4` with the sinusoid, `31` degrees of freedom; permutation `p = 0.73`). For an assumed host mass of `1.25 M_sun` the 3 sigma upper limit corresponds to a companion below about `18 M_Jup`.
+
+This rules out a stellar companion on the transit orbit. It does not confirm a planet: a brown dwarf near the upper limit and a blended eclipsing binary on a neighbouring star are not excluded by this test. Epoch data: ESA Gaia DR4 `RvsEpochParametersSingle`.
+
 ## Literature update (9 December 2026)
 
 An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 6 objects with a specific SIMBAD type or at least five references: **6** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
@@ -49,3 +59,15 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `5495210922073550080` | Gaia-ASOI-00175 | CD-57 1464 | high proper-motion star | 10 | Status unchanged. |
 | `294955405879653120` | Gaia-ASOI-00451 | HD 7834 | star | 8 | Status unchanged. |
 | `4846739618509783808` | Gaia-ASOI-00173 | UCAC2 12359997 | high proper-motion star | 6 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `1712527263348767488` | Gaia-ASOI-00603 | BD+75 511 | SIMBAD | high proper-motion star; 37 references | 0.00 |
+| `2202866529734431744` | Gaia-ASOI-00491 | G 232-51 | SIMBAD | high proper-motion star; 17 references | 0.00 |
+| `2748838035046013696` | Gaia-ASOI-07942 | G 30-53 | SIMBAD | high proper-motion star; 11 references | 0.01 |
