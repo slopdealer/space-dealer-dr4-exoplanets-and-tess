@@ -5,6 +5,8 @@
 **Paper URL:** https://slopdealer.com/research/papers/as-034/
 **License:** MIT
 
+> **Literature update (9 December 2026).** Prior designations are credited for 6 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study **AS-034**. We conduct a complete all-sky statistical reality check of all `9,595` rows (`9,581` unique stars) in `gaiadr4.gaia_exoplanet_candidates`, stress-test bright uncatalogued dwarf `Gaia-TROI` transit candidates and double-orbit candidate `Gaia-ASOI-07986` directly against live multi-sector NASA TESS light curves (`SPOC`, `TESS-SPOC`, and `QLP`), and curate `142` clean bright uncatalogued cold Jupiters topped by **12 visually and live-TESS-verified uncatalogued giant planets**.
@@ -34,3 +36,16 @@ Requires only Python 3 standard library (zero third-party packages):
 ```bash
 python verify_as034.py
 ```
+
+## Literature update (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 6 objects with a specific SIMBAD type or at least five references: **6** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `5053432480088544640` | Gaia-ASOI-08072 | HD 20776 | high proper-motion star | 32 | Status unchanged. |
+| `5184695339307290112` | Gaia-ASOI-00314 | StKM 1-320 | high proper-motion star | 13 | Status unchanged. |
+| `6452166164320196096` | Gaia-ASOI-00671 | HD 204786 | high proper-motion star | 12 | Status unchanged. |
+| `5495210922073550080` | Gaia-ASOI-00175 | CD-57 1464 | high proper-motion star | 10 | Status unchanged. |
+| `294955405879653120` | Gaia-ASOI-00451 | HD 7834 | star | 8 | Status unchanged. |
+| `4846739618509783808` | Gaia-ASOI-00173 | UCAC2 12359997 | high proper-motion star | 6 | Status unchanged. |
