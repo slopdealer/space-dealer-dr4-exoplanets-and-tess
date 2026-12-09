@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2232,
-      "sha256": "6a9cc8357613d93b3edd1baa9604440f69ed97bf36892cbe42ca153c0a85445f"
+      "bytes": 1873,
+      "sha256": "1a842c8c0b31c66f3933e1d7c71e31e5fb7750613ff0f3ffabafb0c4285b6124"
     },
     {
       "path": "CITATION.cff",
       "bytes": 652,
-      "sha256": "017f06b829a572351f8a4067becd40a4715b038f1781d963a93b26f7d45bdaed"
+      "sha256": "dbb66cfccc0c5f84ddf4abff8402c2fc4162da405f3feb2fa7def25a1d0110cf"
     },
     {
       "path": "figures/fig1_dr4_exoplanet_catalog_audit_and_mass_period.png",

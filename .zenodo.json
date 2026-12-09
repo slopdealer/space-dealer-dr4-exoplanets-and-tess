@@ -1,7 +1,7 @@
 {
   "title": "All-Sky Audit of the Gaia DR4 Exoplanet Candidate Table with TESS Transit Checks, and a Vetted Shortlist of Twelve Gaia Giant-Planet Candidates (AS-034)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-034 (Slop Dealer Research Institute, Perth, WA, Australia). We audit all 9,595 rows (9,581 unique sources) of gaiadr4.gaia_exoplanet_candidates against live NASA Exoplanet Archive (pscomppars and toi), ExoFOP-TESS, eROSITA eRASS1, AAVSO VSX, OpenAlex, arXiv, Gaia DR4 neighbor tables (optical_pair and gaia_source_environment), live multi-sector NASA TESS light curves (SPOC, TESS-SPOC, and QLP), and 30 x 30 arcsec optical cutouts. We quantify a 78.90% (5,821/7,378) stellar-mass upper-bound trap (m2_upper > 80 M_Jup), pure PDark pathologies (161 rows, 55.90% e > 0.7, median sig = 2.21), a 63.02% astrometric baseline pile-up at 1,000-2,000 d, an 83.3% (5/6; 6/10 expanded) live-TESS flat false-alarm rate among bright uncatalogued Gaia-TROI transits driven by sub-2 arcsec visual doubles, a 75% (3/4) period-aliasing rate among genuine Gaia transit detections, and the RS CVn debunking of double-orbit candidate Gaia-ASOI-07986. We release 142 clean uncatalogued cold Jupiters and a Gold 12 visually and TESS-verified catalog led by the young 50.1 pc X-ray-active repeat-superflaring K4V host Gaia-ASOI-00314 (5.49 M_Jup, i = 87.8 deg, twin 32.1-sigma and 22.8-sigma superflares) and the rescued 175.3-sigma Hot Jupiter Gaia-TROI-01012 (1.31 R_Jup, true 6.08-yr TESS P = 3.882653 d vs Gaia alias 3.417051 d). Full paper: https://slopdealer.com/research/papers/as-034/",
+  "description": "Audits all 9,595 rows of Gaia DR4's exoplanet candidate table and finds that 5,821 of 7,378 catalogued upper mass bounds (78.9%) still allow a stellar companion above 80 Jupiter masses. TESS light curves show no transit for five of six bright Gaia transit candidates, and three of four real transits have periods different from Gaia's; these are small-sample counts, not catalogue rates. A shortlist of 142 cold-Jupiter candidates and 12 featured systems is drawn from Gaia's own candidate list, with most periods between 1,000 and 2,100 days, where Gaia DR4 orbits pile up near the mission time span. The 11 astrometric candidates await radial-velocity confirmation, and the transit candidate Gaia-TROI-01012 was already reported at its 3.883-day period by Olmschenk et al. (2021) and Melton et al. (2024). Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-034/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -29,5 +29,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
