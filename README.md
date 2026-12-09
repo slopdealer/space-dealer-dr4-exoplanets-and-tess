@@ -11,6 +11,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study **AS-034**. We conduct a complete all-sky statistical reality check of all `9,595` rows (`9,581` unique stars) in `gaiadr4.gaia_exoplanet_candidates`, stress-test bright uncatalogued dwarf `Gaia-TROI` transit candidates and double-orbit candidate `Gaia-ASOI-07986` directly against live multi-sector NASA TESS light curves (`SPOC`, `TESS-SPOC`, and `QLP`), and curate `142` clean bright uncatalogued cold Jupiters topped by **12 Gaia DR4 giant-planet candidates (11 Gaia-ASOI astrometric candidates awaiting radial velocities and the previously reported transit candidate TIC 34371411.01)**.
@@ -73,6 +75,14 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | `1712527263348767488` | Gaia-ASOI-00603 | BD+75 511 | SIMBAD | high proper-motion star; 37 references | 0.00 |
 | `2202866529734431744` | Gaia-ASOI-00491 | G 232-51 | SIMBAD | high proper-motion star; 17 references | 0.00 |
 | `2748838035046013696` | Gaia-ASOI-07942 | G 30-53 | SIMBAD | high proper-motion star; 11 references | 0.01 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 1 object of this study is affected: for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `2999907976198598784` | Gaia-TROI-01012 | Unchanged: Known Object (Independent Recovery) | This transit signal was already reported at the same 3.88-day period by Olmschenk et al. (2021) and Melton et al. (2024) and is in the Gaia DR4 transit paper (arXiv:2612.03385); it remains an unconfirmed planet candidate. Two measurements of the odd and even transit depths disagree: the study table gives a 10.7 sigma difference, and a new fold of three TESS sectors gives 0.9 sigma. This is unresolved. |
 
 ## Acknowledgements
 
