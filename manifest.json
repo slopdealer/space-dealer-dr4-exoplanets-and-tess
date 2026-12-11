@@ -4,17 +4,17 @@
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "generated_date": "2026-12-07",
   "line_endings": "LF",
-  "file_count": 12,
+  "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1894,
-      "sha256": "4823b9507d4e235cf238b2ad460de4d8e6d80b27edd1fff3fe44b4625ac73591"
+      "bytes": 1842,
+      "sha256": "495d331f72bda46008a28bb17ef6925c71423bb5ecc49583844740f7fa37597b"
     },
     {
       "path": "CITATION.cff",
       "bytes": 652,
-      "sha256": "3294a143881c73e6983ed5dc128d02d1293aaa72346de7aef9297d2f3006ef34"
+      "sha256": "672f64a435178f81a2df73c2f8b7794dc5984b27255efefa540731064589e306"
     },
     {
       "path": "figures/fig1_dr4_exoplanet_catalog_audit_and_mass_period.png",
@@ -65,6 +65,11 @@
       "path": "verify_as034.py",
       "bytes": 13069,
       "sha256": "9a8bf1c7300c4d553f04ce39d340cdf53fe34d422210b53e992fab0027e217c8"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 712,
+      "sha256": "887be74054f7bee60dd03ddc725f2889540833e1f7212830f87ea3c4035a1040"
     }
   ]
 }
