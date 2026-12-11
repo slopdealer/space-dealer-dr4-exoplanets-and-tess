@@ -1,7 +1,7 @@
 {
   "title": "All-Sky Audit of the Gaia DR4 Exoplanet Candidate Table with TESS Transit Checks, and a Vetted Shortlist of Twelve Gaia Giant-Planet Candidates (AS-034)",
   "upload_type": "dataset",
-  "description": "Audits all 9,595 rows of Gaia DR4's exoplanet candidate table and finds that 5,821 of 7,378 catalogued upper mass bounds (78.9%) still allow a stellar companion above 80 Jupiter masses. TESS light curves show no transit for five of six bright Gaia transit candidates, and three of four real transits have periods different from Gaia's; these are small-sample counts, not catalogue rates. A shortlist of 142 cold-Jupiter candidates and 12 featured systems is drawn from Gaia's own candidate list, with most periods between 1,000 and 2,100 days, where Gaia DR4 orbits pile up near the mission time span. The 11 astrometric candidates await radial-velocity confirmation, and the transit candidate Gaia-TROI-01012 was already reported at its 3.883-day period by Olmschenk et al. (2021) and Melton et al. (2024). Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-034/",
+  "description": "Audits all 9,595 rows of Gaia DR4's exoplanet candidate table and finds that 5,821 of 7,378 catalogued upper mass bounds (78.9%) still allow a stellar companion above 80 Jupiter masses. TESS light curves show no transit for five of six bright Gaia transit candidates, and three of four real transits have periods different from Gaia's; these are small-sample counts, not catalogue rates. A shortlist of 142 cold-Jupiter candidates and 12 featured systems is drawn from Gaia's own candidate list, with most periods between 1,000 and 2,100 days, where Gaia DR4 orbits pile up near the mission time span. The 11 astrometric candidates await radial-velocity confirmation, and the transit candidate Gaia-TROI-01012 was already reported at its 3.883-day period by Olmschenk et al. (2021) and Melton et al. (2024). Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 3 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-034/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -30,5 +30,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }

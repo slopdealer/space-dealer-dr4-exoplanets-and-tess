@@ -13,6 +13,8 @@
 
 > **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 3 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 This open-data archive accompanies Space Dealer Astronomy Study **AS-034**. We conduct a complete all-sky statistical reality check of all `9,595` rows (`9,581` unique stars) in `gaiadr4.gaia_exoplanet_candidates`, stress-test bright uncatalogued dwarf `Gaia-TROI` transit candidates and double-orbit candidate `Gaia-ASOI-07986` directly against live multi-sector NASA TESS light curves (`SPOC`, `TESS-SPOC`, and `QLP`), and curate `142` clean bright uncatalogued cold Jupiters topped by **12 Gaia DR4 giant-planet candidates (11 Gaia-ASOI astrometric candidates awaiting radial velocities and the previously reported transit candidate TIC 34371411.01)**.
@@ -83,6 +85,18 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
 | `2999907976198598784` | Gaia-TROI-01012 | Unchanged: Known Object (Independent Recovery) | This transit signal was already reported at the same 3.88-day period by Olmschenk et al. (2021) and Melton et al. (2024) and is in the Gaia DR4 transit paper (arXiv:2612.03385); it remains an unconfirmed planet candidate. Two measurements of the odd and even transit depths disagree: the study table gives a 10.7 sigma difference, and a new fold of three TESS sectors gives 0.9 sigma. This is unresolved. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 3 objects get a correction or a credit to earlier catalogue entries, with their status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `2202866529734431744` | Gaia-ASOI-00491 | Gold Discovery | The host is the primary of the wide visual pair GIC 175 in the Washington Double Star Catalog, with a companion at 160 arcsec, far too wide to cause the 995 day signal. |
+| `5495210922073550080` | Gaia-ASOI-00175 | Gold Discovery | Catalogued in the Washington Double Star Catalog as UC 1448, with a visual companion at 11.9 arcsec, too wide to cause the 1,755 day orbit. |
+| `6452166164320196096` | Gaia-ASOI-00671 | Gold Discovery | Part of the visual multiple TVB 320 in the Washington Double Star Catalog (a pair at 9.6 arcsec), too wide to cause the Gaia DR4 orbit. |
 
 ## Acknowledgements
 
